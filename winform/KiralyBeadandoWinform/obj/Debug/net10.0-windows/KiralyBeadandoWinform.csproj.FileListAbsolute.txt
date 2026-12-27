@@ -1,0 +1,17 @@
+D:\király sanyi flask\winform\KiralyBeadandoWinform\bin\Debug\net10.0-windows\KiralyBeadandoWinform.exe
+D:\király sanyi flask\winform\KiralyBeadandoWinform\bin\Debug\net10.0-windows\KiralyBeadandoWinform.deps.json
+D:\király sanyi flask\winform\KiralyBeadandoWinform\bin\Debug\net10.0-windows\KiralyBeadandoWinform.runtimeconfig.json
+D:\király sanyi flask\winform\KiralyBeadandoWinform\bin\Debug\net10.0-windows\KiralyBeadandoWinform.dll
+D:\király sanyi flask\winform\KiralyBeadandoWinform\bin\Debug\net10.0-windows\KiralyBeadandoWinform.pdb
+D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\KiralyBeadandoWinform.Form1.resources
+D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\KiralyBeadandoWinform.csproj.GenerateResource.cache
+D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\KiralyBeadandoWinform.GeneratedMSBuildEditorConfig.editorconfig
+D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\KiralyBeadandoWinform.AssemblyInfoInputs.cache
+D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\KiralyBeadandoWinform.AssemblyInfo.cs
+D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\KiralyBeadandoWinform.csproj.CoreCompileInputs.cache
+D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\KiralyBeadandoWinform.dll
+D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\refint\KiralyBeadandoWinform.dll
+D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\KiralyBeadandoWinform.pdb
+D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\KiralyBeadandoWinform.genruntimeconfig.cache
+D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\ref\KiralyBeadandoWinform.dll
+D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\KiralyBe.4A0DE0D6.Up2Date
