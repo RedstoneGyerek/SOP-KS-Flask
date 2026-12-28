@@ -3,6 +3,6 @@
 __pycache__/
 .pytest_cache/
 *.py[cod]
-winform/KiralyBeadandoWinform/.vs/KiralyBeadandoWinform.slnx/DesignTimeBuild/*
-winform/KiralyBeadandoWinform/.vs/KiralyBeadandoWinform.slnx/FileContentIndex/*
-winform/KiralyBeadandoWinform/.vs/KiralyBeadandoWinform.slnx/v18/*
+winform/KiralyBeadandoWinform/.vs/KiralyBeadandoWinform.slnx/DesignTimeBuild/
+winform/KiralyBeadandoWinform/.vs/KiralyBeadandoWinform.slnx/FileContentIndex/
+winform/KiralyBeadandoWinform/.vs/KiralyBeadandoWinform.slnx/v18/
