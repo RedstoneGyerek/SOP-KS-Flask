@@ -15,3 +15,6 @@ D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\K
 D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\KiralyBeadandoWinform.genruntimeconfig.cache
 D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\ref\KiralyBeadandoWinform.dll
 D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\KiralyBe.4A0DE0D6.Up2Date
+D:\király sanyi flask\winform\KiralyBeadandoWinform\bin\Debug\net10.0-windows\KiralyBeadandoWinform.runtimeconfig.dev.json
+D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\KiralyBeadandoWinform.NewEvent.resources
+D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\KiralyBeadandoWinform.sourcelink.json

@@ -6,6 +6,27 @@ info:
 servers:
   - url: http://localhost:3000
 paths:
+  /auth:
+    get:
+      summary: Bearer-token ellenőrzése
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          description: A Bearer-token érvényes.
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - authenticated
+                properties:
+                  authenticated:
+                    type: boolean
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "503":
+          description: Nincs beállítva az API_TOKEN.
   /events:
     get:
       summary: Események listázása

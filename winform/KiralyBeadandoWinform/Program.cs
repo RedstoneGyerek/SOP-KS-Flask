@@ -1,3 +1,4 @@
+using System.Net.Http.Headers;
 using System.Net.Http.Json;
 using System.Text.Json;
 
@@ -5,7 +6,7 @@ namespace KiralyBeadandoWinform
 {
     internal static class Program
     {
-        private static readonly HttpClient Client = new()
+        public static readonly HttpClient Client = new()
         {
             BaseAddress = new Uri("http://127.0.0.1:3000/"),
             Timeout = TimeSpan.FromSeconds(20)
@@ -13,6 +14,26 @@ namespace KiralyBeadandoWinform
 
         public static List<Event> Events { get; private set; } = new();
         public static List<Organizer> Organizers { get; private set; } = new();
+        public static bool friss = false;
+        public static bool IsLoggedIn { get; private set; }
+
+        public static async Task LoginAsync(string token)
+        {
+            if (string.IsNullOrWhiteSpace(token))
+            {
+                throw new ArgumentException("Az API-token nem lehet üres.", nameof(token));
+            }
+
+            string trimmedToken = token.Trim();
+            using HttpRequestMessage request = new(HttpMethod.Get, "auth");
+            request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", trimmedToken);
+            using HttpResponseMessage response = await Client.SendAsync(request);
+            response.EnsureSuccessStatusCode();
+
+            Client.DefaultRequestHeaders.Authorization =
+                new AuthenticationHeaderValue("Bearer", trimmedToken);
+            IsLoggedIn = true;
+        }
 
         public static async Task UpdateLists()
         {

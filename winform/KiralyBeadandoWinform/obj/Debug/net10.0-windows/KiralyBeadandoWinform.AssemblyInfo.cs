@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KiralyBeadandoWinform")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d6d0d307a98a695f987864ed67333dd4264b7660")]
 [assembly: System.Reflection.AssemblyProductAttribute("KiralyBeadandoWinform")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KiralyBeadandoWinform")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
