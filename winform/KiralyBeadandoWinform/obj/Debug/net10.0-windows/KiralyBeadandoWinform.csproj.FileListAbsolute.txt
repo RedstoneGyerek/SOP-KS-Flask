@@ -18,3 +18,4 @@ D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\K
 D:\király sanyi flask\winform\KiralyBeadandoWinform\bin\Debug\net10.0-windows\KiralyBeadandoWinform.runtimeconfig.dev.json
 D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\KiralyBeadandoWinform.NewEvent.resources
 D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\KiralyBeadandoWinform.sourcelink.json
+D:\király sanyi flask\winform\KiralyBeadandoWinform\obj\Debug\net10.0-windows\KiralyBeadandoWinform.UpdateEvent.resources
