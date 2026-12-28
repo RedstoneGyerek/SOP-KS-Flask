@@ -39,6 +39,23 @@ def test_event_writes_require_bearer_token():
     assert response.headers["WWW-Authenticate"] == "Bearer"
 
 
+def test_auth_endpoint_verifies_bearer_token():
+    client = make_app().test_client()
+
+    valid_response = client.get(
+        "/auth",
+        headers={"Authorization": "Bearer test-secret"},
+    )
+    invalid_response = client.get(
+        "/auth",
+        headers={"Authorization": "Bearer wrong-token"},
+    )
+
+    assert valid_response.status_code == 200
+    assert valid_response.json == {"authenticated": True}
+    assert invalid_response.status_code == 401
+
+
 def test_event_writes_are_disabled_when_token_is_not_configured():
     response = make_app(api_token="").test_client().delete("/events/1")
 
