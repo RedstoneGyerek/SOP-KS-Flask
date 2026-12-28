@@ -22,7 +22,7 @@ class Event(db.Model):
         Index("ix_events_date_start", "event_date", "start_time"),
     )
 
-    event_id = db.Column(db.Integer, primary_key=True)
+    event_id = db.Column(db.Integer, primary_key=True, autoincrement=True)
     organizer_code = db.Column(
         db.String(30),
         db.ForeignKey("organizers.organizer_code", ondelete="RESTRICT"),
