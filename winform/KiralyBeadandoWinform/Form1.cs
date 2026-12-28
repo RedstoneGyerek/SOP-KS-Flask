@@ -71,7 +71,10 @@ namespace KiralyBeadandoWinform
 
         private void button5_Click(object sender, EventArgs e)
         {
-            //
+            Program.friss = false;
+
+            DeleteEvent asd = new();
+            asd.ShowDialog();
         }
 
         private async void button3_Click(object sender, EventArgs e)

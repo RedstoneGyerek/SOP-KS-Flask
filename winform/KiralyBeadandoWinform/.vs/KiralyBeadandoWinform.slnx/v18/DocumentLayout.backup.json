@@ -3,18 +3,6 @@
   "WorkspaceRootPath": "D:\\kir\u00E1ly sanyi flask\\winform\\KiralyBeadandoWinform\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FA55FEEC-C5E3-DC60-7EB3-DD99F3F71660}|KiralyBeadandoWinform.csproj|d:\\kir\u00E1ly sanyi flask\\winform\\kiralybeadandowinform\\updateevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FA55FEEC-C5E3-DC60-7EB3-DD99F3F71660}|KiralyBeadandoWinform.csproj|solutionrelative:updateevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FA55FEEC-C5E3-DC60-7EB3-DD99F3F71660}|KiralyBeadandoWinform.csproj|d:\\kir\u00E1ly sanyi flask\\winform\\kiralybeadandowinform\\updateevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{FA55FEEC-C5E3-DC60-7EB3-DD99F3F71660}|KiralyBeadandoWinform.csproj|solutionrelative:updateevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FA55FEEC-C5E3-DC60-7EB3-DD99F3F71660}|KiralyBeadandoWinform.csproj|d:\\kir\u00E1ly sanyi flask\\winform\\kiralybeadandowinform\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FA55FEEC-C5E3-DC60-7EB3-DD99F3F71660}|KiralyBeadandoWinform.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{FA55FEEC-C5E3-DC60-7EB3-DD99F3F71660}|KiralyBeadandoWinform.csproj|d:\\kir\u00E1ly sanyi flask\\winform\\kiralybeadandowinform\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FA55FEEC-C5E3-DC60-7EB3-DD99F3F71660}|KiralyBeadandoWinform.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -23,20 +11,8 @@
       "RelativeMoniker": "D:0:0:{FA55FEEC-C5E3-DC60-7EB3-DD99F3F71660}|KiralyBeadandoWinform.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FA55FEEC-C5E3-DC60-7EB3-DD99F3F71660}|KiralyBeadandoWinform.csproj|d:\\kir\u00E1ly sanyi flask\\winform\\kiralybeadandowinform\\newevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FA55FEEC-C5E3-DC60-7EB3-DD99F3F71660}|KiralyBeadandoWinform.csproj|solutionrelative:newevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FA55FEEC-C5E3-DC60-7EB3-DD99F3F71660}|KiralyBeadandoWinform.csproj|D:\\kir\u00E1ly sanyi flask\\winform\\KiralyBeadandoWinform\\newevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{FA55FEEC-C5E3-DC60-7EB3-DD99F3F71660}|KiralyBeadandoWinform.csproj|solutionrelative:newevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FA55FEEC-C5E3-DC60-7EB3-DD99F3F71660}|KiralyBeadandoWinform.csproj|d:\\kir\u00E1ly sanyi flask\\winform\\kiralybeadandowinform\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FA55FEEC-C5E3-DC60-7EB3-DD99F3F71660}|KiralyBeadandoWinform.csproj|solutionrelative:event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FA55FEEC-C5E3-DC60-7EB3-DD99F3F71660}|KiralyBeadandoWinform.csproj|d:\\kir\u00E1ly sanyi flask\\winform\\kiralybeadandowinform\\organizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FA55FEEC-C5E3-DC60-7EB3-DD99F3F71660}|KiralyBeadandoWinform.csproj|solutionrelative:organizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FA55FEEC-C5E3-DC60-7EB3-DD99F3F71660}|KiralyBeadandoWinform.csproj|d:\\kir\u00E1ly sanyi flask\\winform\\kiralybeadandowinform\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA55FEEC-C5E3-DC60-7EB3-DD99F3F71660}|KiralyBeadandoWinform.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 23,
+          "SelectedChildIndex": 24,
           "Children": [
             {
               "$type": "Bookmark",
@@ -142,33 +118,6 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "UpdateEvent.cs",
-              "DocumentMoniker": "D:\\kir\u00E1ly sanyi flask\\winform\\KiralyBeadandoWinform\\UpdateEvent.cs",
-              "RelativeDocumentMoniker": "UpdateEvent.cs",
-              "ToolTip": "D:\\kir\u00E1ly sanyi flask\\winform\\KiralyBeadandoWinform\\UpdateEvent.cs",
-              "RelativeToolTip": "UpdateEvent.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAYwAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-28T08:57:42.51Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "UpdateEvent.cs [Design]",
-              "DocumentMoniker": "D:\\kir\u00E1ly sanyi flask\\winform\\KiralyBeadandoWinform\\UpdateEvent.cs",
-              "RelativeDocumentMoniker": "UpdateEvent.cs",
-              "ToolTip": "D:\\kir\u00E1ly sanyi flask\\winform\\KiralyBeadandoWinform\\UpdateEvent.cs [Design]",
-              "RelativeToolTip": "UpdateEvent.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-28T08:56:24.847Z",
-              "EditorCaption": " [Design]",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\kir\u00E1ly sanyi flask\\winform\\KiralyBeadandoWinform\\Program.cs",
@@ -183,66 +132,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "NewEvent.cs",
-              "DocumentMoniker": "D:\\kir\u00E1ly sanyi flask\\winform\\KiralyBeadandoWinform\\NewEvent.cs",
-              "RelativeDocumentMoniker": "NewEvent.cs",
-              "ToolTip": "D:\\kir\u00E1ly sanyi flask\\winform\\KiralyBeadandoWinform\\NewEvent.cs",
-              "RelativeToolTip": "NewEvent.cs",
-              "ViewState": "AgIAAHoAAAAAAAAAAAAAwIAAAABIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-28T07:42:21.43Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "NewEvent.cs [Design]",
-              "DocumentMoniker": "D:\\kir\u00E1ly sanyi flask\\winform\\KiralyBeadandoWinform\\NewEvent.cs",
-              "RelativeDocumentMoniker": "NewEvent.cs",
-              "ToolTip": "D:\\kir\u00E1ly sanyi flask\\winform\\KiralyBeadandoWinform\\NewEvent.cs [Design]",
-              "RelativeToolTip": "NewEvent.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-28T07:46:18.005Z",
-              "EditorCaption": " [Design]",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Event.cs",
-              "DocumentMoniker": "D:\\kir\u00E1ly sanyi flask\\winform\\KiralyBeadandoWinform\\Event.cs",
-              "RelativeDocumentMoniker": "Event.cs",
-              "ToolTip": "D:\\kir\u00E1ly sanyi flask\\winform\\KiralyBeadandoWinform\\Event.cs",
-              "RelativeToolTip": "Event.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-27T10:17:14.35Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Organizer.cs",
-              "DocumentMoniker": "D:\\kir\u00E1ly sanyi flask\\winform\\KiralyBeadandoWinform\\Organizer.cs",
-              "RelativeDocumentMoniker": "Organizer.cs",
-              "ToolTip": "D:\\kir\u00E1ly sanyi flask\\winform\\KiralyBeadandoWinform\\Organizer.cs",
-              "RelativeToolTip": "Organizer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-27T10:17:07.433Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "Form1.cs",
               "DocumentMoniker": "D:\\kir\u00E1ly sanyi flask\\winform\\KiralyBeadandoWinform\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
               "ToolTip": "D:\\kir\u00E1ly sanyi flask\\winform\\KiralyBeadandoWinform\\Form1.cs",
               "RelativeToolTip": "Form1.cs",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAIwEQAAAAdAAAAAAAAAA==",
+              "ViewState": "AgIAADYAAAAAAAAAAAAIwEwAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-27T10:16:16.789Z",
               "EditorCaption": "",
@@ -250,7 +146,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "D:\\kir\u00E1ly sanyi flask\\winform\\KiralyBeadandoWinform\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",

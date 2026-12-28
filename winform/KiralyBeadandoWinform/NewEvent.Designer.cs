@@ -138,6 +138,7 @@
             date_input.CausesValidation = false;
             date_input.Location = new Point(118, 210);
             date_input.Name = "date_input";
+            date_input.PlaceholderText = "YYYY-MM-DD";
             date_input.Size = new Size(128, 23);
             date_input.TabIndex = 10;
             // 
@@ -146,6 +147,7 @@
             stime_input.CausesValidation = false;
             stime_input.Location = new Point(118, 264);
             stime_input.Name = "stime_input";
+            stime_input.PlaceholderText = "00:00";
             stime_input.Size = new Size(64, 23);
             stime_input.TabIndex = 12;
             // 
@@ -163,6 +165,7 @@
             etime_input.CausesValidation = false;
             etime_input.Location = new Point(118, 317);
             etime_input.Name = "etime_input";
+            etime_input.PlaceholderText = "00:00";
             etime_input.Size = new Size(64, 23);
             etime_input.TabIndex = 14;
             // 
@@ -177,12 +180,10 @@
             // 
             // msgbox
             // 
-            msgbox.AutoSize = false;
             msgbox.Location = new Point(12, 401);
             msgbox.Name = "msgbox";
             msgbox.Size = new Size(306, 48);
             msgbox.TabIndex = 15;
-            msgbox.Text = "";
             // 
             // NewEvent
             // 

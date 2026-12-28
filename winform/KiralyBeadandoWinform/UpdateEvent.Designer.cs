@@ -54,6 +54,7 @@
             etime_input.CausesValidation = false;
             etime_input.Location = new Point(118, 357);
             etime_input.Name = "etime_input";
+            etime_input.PlaceholderText = "00:00";
             etime_input.Size = new Size(64, 23);
             etime_input.TabIndex = 29;
             etime_input.Visible = false;
@@ -72,6 +73,7 @@
             stime_input.CausesValidation = false;
             stime_input.Location = new Point(118, 304);
             stime_input.Name = "stime_input";
+            stime_input.PlaceholderText = "00:00";
             stime_input.Size = new Size(64, 23);
             stime_input.TabIndex = 27;
             stime_input.Visible = false;
@@ -90,6 +92,7 @@
             date_input.CausesValidation = false;
             date_input.Location = new Point(118, 250);
             date_input.Name = "date_input";
+            date_input.PlaceholderText = "YYYY-MM-DD";
             date_input.Size = new Size(128, 23);
             date_input.TabIndex = 25;
             date_input.Visible = false;
