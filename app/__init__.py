@@ -188,6 +188,11 @@ def create_app(test_config: dict[str, Any] | None = None) -> Flask:
     def openapi_spec() -> Any:
         return send_from_directory(app.root_path, "openapi.yaml", mimetype="application/yaml")
 
+    @app.get("/auth")
+    @_authorized
+    def verify_token() -> Any:
+        return jsonify(authenticated=True)
+
 
     @app.get("/events")
     def list_events() -> Any:
