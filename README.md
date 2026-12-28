@@ -53,6 +53,7 @@ REST API Flask és MySQL/MariaDB alapokon. Az API OpenAPI 3.0 specifikációja a
 
 | Metódus | Útvonal | Leírás |
 | --- | --- | --- |
+| `GET` | `/auth` | Bearer-token ellenőrzése |
 | `GET` | `/events` | Minden esemény, dátum és kezdési idő szerint rendezve |
 | `GET` | `/events?date=2026-10-15` | Események szűrése napra |
 | `POST` | `/events` | Esemény létrehozása |
