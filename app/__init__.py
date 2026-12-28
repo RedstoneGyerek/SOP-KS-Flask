@@ -147,9 +147,6 @@ def _authorized(view: F) -> F:
 def _organizer_exists(organizer_code: str) -> bool:
     return db.session.get(Organizer, organizer_code) is not None
 
-def _event_exists(event_id: int) -> bool:
-    return db.session.get(Event, event_id) is not None
-
 
 
 def create_app(test_config: dict[str, Any] | None = None) -> Flask:
@@ -221,8 +218,6 @@ def create_app(test_config: dict[str, Any] | None = None) -> Flask:
             return jsonify(error="A kezdési időnek meg kell előznie a befejezési időt."), 400
         if not _organizer_exists(values["organizer_code"]):
             return jsonify(error="A megadott szervező nem található."), 404
-        if _event_exists(values["event_id"]):
-            return jsonify(error="Már létezik esemény ezzel a kóddal."), 409
 
         event = Event(**values)
         db.session.add(event)
